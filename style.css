@@ -1,0 +1,296 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body, html {
+  width: 100%;
+  height: 100%;
+  font-family: 'Poppins', sans-serif;
+  color: #fff;
+  overflow: hidden;
+}
+body {
+  display: flex;
+  justify-content: center;  /* horizontal */
+  align-items: center;      /* vertikal */
+}
+
+/* ====== HALAMAN WELCOME ====== */
+.background {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  background: url("images/start-image.png") center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(4px);
+  z-index: 1;
+}
+
+.header {
+  position: absolute;
+  top: 30px;
+  left: 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  z-index: 2;
+}
+
+.logo {
+  width: 140px;
+  margin-bottom: 8px;
+}
+
+.content {
+  position: relative;
+  z-index: 2;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.welcome {
+  font-size: 1rem;
+  letter-spacing: 3px;
+  margin-bottom: 10px;
+}
+
+.title {
+  font-family: 'Great Vibes', cursive;
+  font-size: 6rem;
+  font-weight: 400;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  font-size: 1.2rem;
+  letter-spacing: 3px;
+  margin-bottom: 40px;
+}
+
+.login-btn {
+  background-color: rgba(255, 255, 255, 0.85);
+  text-decoration: none;
+  color: #333;
+  border: none;
+  padding: 12px 45px;
+  border-radius: 50px;
+  font-weight: 500;
+  letter-spacing: 2px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.login-btn:hover {
+  background-color: #fff;
+  transform: scale(1.05);
+}
+
+/* ====== HALAMAN LOGIN ====== */
+.login-container {
+  position: relative;
+  z-index: 2;
+  background-color: rgba(255, 255, 255, 0.95);
+  padding: 40px 60px;
+  border-radius: 10px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+  text-align: center;
+  width: 400px;
+  max-width: 90%;
+  animation: fadeIn 1.2s ease;
+}
+
+.logo-login {
+  width: 200px;
+  margin-bottom: 10px;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  top: 10px;
+  gap: 20px;
+}
+
+.input-group {
+  display: flex;
+  align-items: center;
+  background-color: #f3f0eb;
+  border-radius: 30px;
+  padding: 10px 20px;
+}
+
+.input-group i {
+  color: #666;
+  font-size: 18px;
+  margin-right: 12px;
+}
+
+.input-group input {
+  border: none;
+  outline: none;
+  background: none;
+  width: 100%;
+  font-size: 15px;
+  color: #013220;
+}
+
+.green {
+  background-color: #046d3c !important;
+  color: #fff !important;
+}
+
+.green:hover {
+  background-color: #02562f !important;
+  transform: scale(1.05);
+}
+
+/* === NAVBAR === */
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  padding: 20px 60px;
+  display: flex;
+  align-items: center;
+  background: transparent;
+  z-index: 100;
+}
+
+.navbar .logo {
+  display: flex;
+  align-items: center;
+  font-weight: 600;
+  font-size: 18px;
+  color: #fff;
+}
+
+.navbar .logo img {
+  width: 50px;
+  margin-right: 12px;
+}
+
+.navbar nav {
+  margin-left: auto;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 40px;
+  margin-right: 30px;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  letter-spacing: 1px;
+}
+
+.navbar a:hover {
+  text-decoration: underline;
+}
+
+.search {
+  font-size: 22px;
+  cursor: pointer;
+}
+
+/* === HERO === */
+.hero {
+  height: 110vh; /* lebih tinggi sedikit dari layar */
+  background: url("BgHome.jpeg") center/cover no-repeat;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.overlay {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+}
+
+.hero-content {
+  position: relative;
+  text-align: center;
+  z-index: 1;
+}
+
+.title {
+  font-family: 'Great Vibes', cursive;
+  font-size: 100px;
+  color: white;
+}
+
+.subtitle {
+  font-size: 22px;
+  letter-spacing: 2px;
+  margin-top: 10px;
+}
+
+/* === FOOTER === */
+footer {
+  background-color: rgba(0, 40, 30, 0.9);
+  padding: 40px 100px;
+  color: white;
+  min-height: 40vh; /* biar terasa muncul saat digulir */
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.contact h3 {
+  margin-bottom: 10px;
+}
+
+.contact p {
+  margin: 6px 0;
+}
+
+.social p {
+  display: flex;
+  align-items: center;
+  margin: 8px 0;
+}
+
+.social img {
+  width: 20px;
+  margin-right: 8px;
+}
+
+.copyright {
+  text-align: center;
+  margin-top: 30px;
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+
+/* ====== ANIMASI ======
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+} */
